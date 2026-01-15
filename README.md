@@ -1,4 +1,4 @@
-# OTF to Glyphr Studio 2 Kerning Importer
+# Glyphr Studio OTF Kerning Importer
 
 A simple tool to fix missing kerning in Glyphr Studio 2 projects. It copies the kerning data from your original .otf font file into your .gs2 project file.
 
